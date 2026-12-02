@@ -9,12 +9,14 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
-    <jsp:include page="/WEB-INF/pages/menu.jsp" />
+<jsp:include page="/WEB-INF/pages/menu.jsp" />
 
-    <main class="container-fluid mt-5">
-        <jsp:doBody/>
-    </main>
+<main class="container-fluid mt-5">
+    <jsp:doBody/>
+</main>
 
-    <jsp:include page="/WEB-INF/pages/footer.jsp" />
+<jsp:include page="/WEB-INF/pages/footer.jsp" />
+
+<script src="${pageContext.request.contextPath}/scripts/form-validation.js"></script>
 </body>
 </html>
