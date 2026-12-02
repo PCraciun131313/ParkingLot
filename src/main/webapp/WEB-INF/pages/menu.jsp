@@ -1,4 +1,3 @@
-
 <header data-bs-theme="dark">
     <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
         <div class="container-fluid">
@@ -25,6 +24,11 @@
                     <li class="nav-item">
                         <a class="nav-link${activePage eq 'Cars' ? ' active' : ''}"
                            href="${pageContext.request.contextPath}/Cars">Cars</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link${activePage eq 'Users' ? ' active' : ''}"
+                           href="${pageContext.request.contextPath}/Users">Users</a>
                     </li>
 
                     <li class="nav-item">
